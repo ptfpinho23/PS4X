@@ -1,0 +1,10 @@
+# Third-party binaries, dumps, decompiler output and Ghidra projects: never published
+/private/
+*.pkg
+*.prx
+*.sprx
+*.elf
+*.self
+*.gpr
+*.rep/
+__pycache__/
